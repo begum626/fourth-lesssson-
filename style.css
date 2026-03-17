@@ -1,0 +1,83 @@
+ body {
+            width: 80%;
+            margin: 0 auto;
+            background-color: rgb(170, 141, 224);
+            padding: 20px;
+        }
+        
+        .yummi{
+            position: relative; top: 20px; left: 300px;
+        }
+
+        .çakıl{
+            position: absolute; top: 50px; left: 100px;
+        }
+        
+        .fixed{
+            position: fixed;
+            top: 10px;
+            left: 10px;
+        }
+
+        ul{ background-color: rgb(139, 36, 235); color: aquamarine; padding: 10px;
+        }
+
+        button{
+            padding: 20px;
+            margin-right: 10px;
+            border: 5px dotted blue ;
+        }
+
+        p{ 
+            color: brown;
+        }
+        .italic{
+            font-style: italic;
+        }
+        .blue{
+            color: blue;
+        }
+        .bisque{
+            color: bisque;
+        }
+        .main-content {
+            width: 70%;
+            float: left;
+            padding: 10px;
+        }
+        
+        .flex-container {
+            display: flex;
+            flex-direction:row;
+            justify-content: center;
+            gap: 5%;
+            height: 300px;
+            align-items: flex-end;
+        }
+        .flex-item{
+            background-color: bisque;
+        }
+
+        .menu-container {
+            color: rgb(72, 61, 139);
+            background-color: rgb(241, 169, 255);
+        
+        }
+
+        .menu {
+            border: 1px solid rgb(48, 48, 139);
+            width: 900px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .links{
+            gap: 10px;
+            display: flex;
+        }
+
+        .photo-grid{
+            display: flex;
+            flex-wrap: wrap;
+            
+        }
